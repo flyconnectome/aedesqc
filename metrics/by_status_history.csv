@@ -5252,3 +5252,24 @@ date,status,n
 2026-12-02,tiny,8
 2026-12-02,to review,1
 2026-12-02,to_review,6422
+2026-12-03,<none>,1326
+2026-12-03,SecondPass,1561
+2026-12-03,adequate,11659
+2026-12-03,check,6
+2026-12-03,complete,3
+2026-12-03,damaged,1
+2026-12-03,duplicate,492
+2026-12-03,fragment,104
+2026-12-03,hard,22
+2026-12-03,incomplete,354
+2026-12-03,large_fragment,13
+2026-12-03,merge_error,63
+2026-12-03,missing soma,382
+2026-12-03,needs_extending,2646
+2026-12-03,not_a_neuron,56
+2026-12-03,outlier_bio,7
+2026-12-03,outlier_seg,1
+2026-12-03,proofread,31
+2026-12-03,tiny,8
+2026-12-03,to review,1
+2026-12-03,to_review,6421
